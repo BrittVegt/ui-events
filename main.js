@@ -26,10 +26,17 @@ designLink.addEventListener('animationend', jumpHandler)
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
 // Stap 1: querySelector
-// let scaleLink = document.querySelector...
+let scaleLink = document.querySelector('a[href="#frontend"]')
 
 // Stap 2: addEventListener
-// scaleLink.addEventListener...
+scaleLink.addEventListener('click', scaleHandler)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 // scaleLink.classList.toggle...
+function scaleHandler() {
+  scaleLink.classList.toggle('scale')
+}
+
+// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
+// Dit is trouwens geen UIEvent, maar een AnimationEvent
+designLink.addEventListener('animationend', scaleHandler)
