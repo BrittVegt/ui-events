@@ -78,3 +78,17 @@ function shakeHandler() {
 // Extraatje: haal de class weer weg zodra de animatie klaar is,
 // zodat je 'm opnieuw kunt triggeren met een volgende dubbelklik
 shakeLink.addEventListener('animationend', shakeHandler)
+
+
+// Kleur voor Sprint-5
+const element = document.getElementById('href="#sprint-5"');
+
+// addventlistener: add
+element.addEventListener('focus', () => {
+  element.classList.add('active');
+});
+
+// En remove voor de blur
+element.addEventListener('blur', () => {
+  element.classList.remove('active');
+});

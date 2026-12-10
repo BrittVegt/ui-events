@@ -182,4 +182,18 @@ a[href="#development"] {
 }
 }
 
+/* Kleurverandering sprint-5*/
+a[href="#sprint-5"] {
+  display: inline-block; 
+  background-color: var(--highlight-secondary); /* Beginachtergrond */
+  color: var(--secondary); /* Begintekstkleur */
+  
+  /* hoe snel de kleur die veranderd */
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
 
+/* de style die hij krijgt als je erop drukt */
+a[href="#sprint-5"]:focus {
+  background-color: #61020a; 
+  color: white;              
+}
