@@ -81,14 +81,30 @@ shakeLink.addEventListener('animationend', shakeHandler)
 
 
 // Kleur voor Sprint-5
-const element = document.getElementById('href="#sprint-5"');
+const sprintLink = document.querySelector('a[href="#sprint-5"]');
 
-// addventlistener: add
-element.addEventListener('focus', () => {
-  element.classList.add('active');
+sprintLink.addEventListener('focus', () => {
+  sprintLink.classList.add('active');
 });
 
-// En remove voor de blur
-element.addEventListener('blur', () => {
-  element.classList.remove('active');
+sprintLink.addEventListener('blur', () => {
+  sprintLink.classList.remove('active');
+});
+
+
+
+//Verander tekst in link
+const fixLink = document.querySelector('a[href="#fix"]');
+
+// Slaat de originele tekst op
+const origineleTekst = fixLink.textContent;
+
+// Luisterd naar mouse over en veranderd de tekst
+fixLink.addEventListener('mouseover', () => {
+  fixLink.textContent = "Fixxiee"; // 
+});
+
+// Luister naar mouseout om de originele tekst terug te zetten
+fixLink.addEventListener('mouseout', () => {
+  fixLink.textContent = origineleTekst;
 });
