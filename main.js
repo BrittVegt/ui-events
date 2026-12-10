@@ -60,3 +60,21 @@ function translateHandler() {
 // Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
 // Dit is trouwens geen UIEvent, maar een AnimationEvent
 translatelink.addEventListener('animationend', translateHandler)
+
+
+
+
+// Translate Shake animatie
+let shakeLink = document.querySelector('a[href="#development"]')
+
+// Stap 2: 
+shakeLink.addEventListener('dblclick', shakeHandler)
+
+// stap 3
+function shakeHandler() {
+  shakeLink.classList.toggle('shake')
+}
+
+// Extraatje: haal de class weer weg zodra de animatie klaar is,
+// zodat je 'm opnieuw kunt triggeren met een volgende dubbelklik
+shakeLink.addEventListener('animationend', shakeHandler)

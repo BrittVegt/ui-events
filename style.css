@@ -105,10 +105,10 @@ a[href="#Frontend"] {
   10% {
     transform: scale(0.7);
   }
-  30% {
+  20% {
     transform: scale(1.3, 0.4);
   }
-  50% {
+  30% {
     transform: scale(-0.5,1);
 
 }
@@ -132,17 +132,53 @@ a[href="#and"] {
 
 @keyframes translate {
   0% {
-    transform: translate(0);
+    transform: translate(40px, 0px);
   }
   10% {
-    transform: translate(42px, 18px);
+    transform: translate(20px, 0px);
+  }
+  20% {
+    transform: translate(50px, 15px);
   }
   30% {
-    transform: translate(-2.1rem, -2ex);
+    transform: translate(-20px, 40px);
   }
-  50% {
-    transform: translate(3ch, 3mm);
+}
 
+/* double click shake animatie */
+
+a[href="#development"] {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.shake {
+  animation-name: shake;
+  animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
+  animation-duration: 1.2s;
+  animation-iteration-count: 1;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-10px);
+  }
+  40% {
+    transform: translateX(10px);
+  }
+  60% {
+    transform: translateX(-10px);
+  }
+  80% {
+    transform: translateX(10px);
+  }
+  100% {
+    transform: translateX(0);
 }
 }
 
