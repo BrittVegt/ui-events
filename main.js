@@ -108,3 +108,18 @@ fixLink.addEventListener('mouseover', () => {
 fixLink.addEventListener('mouseout', () => {
   fixLink.textContent = origineleTekst;
 });
+
+
+
+// Stap 1: Selecteer de link
+const theLink = document.querySelector('a[href="#the"]');
+
+// Stap 2: Luister naar mouseout + class toevoegen
+theLink.addEventListener('mouseout', () => {
+  theLink.classList.add('rotate');
+});
+
+// haalt class weg als klaar is
+theLink.addEventListener('animationend', () => {
+  theLink.classList.remove('rotate');
+});

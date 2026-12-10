@@ -197,3 +197,39 @@ a[href="#sprint-5"]:focus {
   background-color: #61020a; 
   color: white;              
 }
+
+
+
+/* ROTATIE */
+a[href="#the"] {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.rotate {
+  animation-name: rotate;
+  animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
+  animation-duration: 1.2s;
+  animation-iteration-count: 1;
+}
+
+/* Kan geen px gebruiken, deg= degrees want hij draait */
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);  
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);  /* Weer met de klok mee */
+  }
+  100% {
+    transform: rotate(0deg);   /* Terug naar recht */
+  }
+}
