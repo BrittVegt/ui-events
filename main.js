@@ -40,3 +40,23 @@ function scaleHandler() {
 // Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
 // Dit is trouwens geen UIEvent, maar een AnimationEvent
 designLink.addEventListener('animationend', scaleHandler)
+
+
+
+
+
+
+// Translate Animatie
+let  translatelink = document.querySelector('a[href="#and"]')
+
+// Stap 2: addEventListener
+translatelink.addEventListener('click', translateHandler )
+
+// Stap 3:
+function translateHandler() {
+  translatelink.classList.toggle('translate')
+}
+
+// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
+// Dit is trouwens geen UIEvent, maar een AnimationEvent
+translatelink.addEventListener('animationend', translateHandler)

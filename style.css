@@ -82,7 +82,7 @@ a[href="#design"] {
   }
 }
 
-/* Hieronder komen jouw animaties en stijlen */
+/* Hieronder komen jouw animaties en stijlen; SCALE ANIMATIE */
 
 a[href="#Frontend"] {
   position: relative;
@@ -113,3 +113,37 @@ a[href="#Frontend"] {
 
 }
 }
+
+/* TRANSLATE ANIMATIE */
+
+a[href="#and"] {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.translate {
+  animation-name: translate;
+  animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
+  animation-duration: 1.2s;
+  animation-iteration-count: 1;
+}
+
+@keyframes translate {
+  0% {
+    transform: translate(0);
+  }
+  10% {
+    transform: translate(42px, 18px);
+  }
+  30% {
+    transform: translate(-2.1rem, -2ex);
+  }
+  50% {
+    transform: translate(3ch, 3mm);
+
+}
+}
+
+
